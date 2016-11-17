@@ -6,7 +6,9 @@
 
 You can find [development guide](https://msdn.microsoft.com/en-us/library/ee256749.aspx) for the Vision Clinic sample and develop it yourself or simply [download](https://code.msdn.microsoft.com/windowsdesktop/Visual-Studio-LightSwitch-c8e92df4) it. 
 
-The Vision Clinic example stores data in two different databases, linking data between them. In order to simplify the example, we merge two databases into one and create a foreign key between `Product` and `InvoiceDetails` tables.
+The Vision Clinic example stores data in two different databases, linking data between them. In order to simplify the example, we merge two databases into one and create a foreign key between `Product` and `InvoiceDetails` tables, so DB schema looks as follows:
+
+![db-schema](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/db-schema.png)
 
 In fact, we need only the database, so you can find the instruction in the [Database](#Database) section.
 
