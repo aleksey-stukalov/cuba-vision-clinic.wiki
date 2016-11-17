@@ -1,6 +1,8 @@
-# Migration of Lightswitch Sample Application to CUBA Platform
+# Migration of Legacy Application to CUBA Platform
 
+In order to show how your legacy application can be migrated to CUBA, we will use official sample application for MS LightSwitch.
 
+**CUBA application will not change the structure of existing tables**, so CUBA and LS applications will have an ability to work simultaneously, using the same instance of the database.
 
 ##LightSwith Application
 
@@ -11,8 +13,6 @@ The Vision Clinic example stores data in two different databases, linking data b
 ![db-schema](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/db-schema.png)
 
 In fact, we need only the database, so you can find instructions of how to create it in the [Database](#Database) section.
-
-CUBA application will not change the structure of existing tables, so CUBA and LS applications will have an ability to work simultaneously, using the same instance of the database.
 
 ## Database
 To make your application up and running on MS SQL Server:
