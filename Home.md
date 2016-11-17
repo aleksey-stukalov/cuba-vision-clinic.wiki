@@ -1,5 +1,7 @@
 # Migration of Lightswitch Sample Application to CUBA Platform
 
+
+
 ##LightSwith Application
 
 You can find [development guide](https://msdn.microsoft.com/en-us/library/ee256749.aspx) for the Vision Clinic sample and develop it yourself or simply [download](https://code.msdn.microsoft.com/windowsdesktop/Visual-Studio-LightSwitch-c8e92df4) it. 
