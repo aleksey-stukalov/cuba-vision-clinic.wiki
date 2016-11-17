@@ -1,8 +1,8 @@
 # Migration of Legacy Application to CUBA Platform
 
-In order to show how your legacy application can be migrated to CUBA, we will use official sample application for MS LightSwitch.
+In order to show how your legacy application can be migrated to CUBA, we used official sample application for MS LightSwitch.
 
-**CUBA application will not change the structure of existing tables**, so CUBA and LS applications will have an ability to work simultaneously, using the same instance of the database.
+**CUBA application doesn't change the structure of existing tables**, so CUBA and LS applications will have an ability to work simultaneously, using the same instance of the database.
 
 ##LightSwith Application
 
