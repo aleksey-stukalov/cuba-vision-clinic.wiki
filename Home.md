@@ -19,4 +19,14 @@ To make your application up and running on MS SQL Server:
 
 1. Download and install MS SQL Server 2012+ from the [official website](https://www.microsoft.com/en-US/download/details.aspx?id=43351).
 1. Run [create-db.sql](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/mssql-db-scripts/create-db.sql) script; then run [insert-data.sql](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/mssql-db-scripts/insert-data.sql) script.
-1. Enable SQL Server and Windows Authentication mode and `sa` user to login as it is shown [here](https://msdn.microsoft.com/en-us/library/ms188670.aspx). Remember password for the `sa`, it will be used for connecting the database from CUBA Application.
+1. Enable SQL Server and Windows Authentication mode and `sa` user to login as it is shown [here](https://msdn.microsoft.com/en-us/library/ms188670.aspx). Remember password for the `sa`, it will be used for connecting the database from our CUBA application.
+
+## Run CUBA application
+To run this application follow the steps below:
+
+1. [Download](https://www.cuba-platform.com/download) and install the latest version of the CUBA Studio.
+1. [Download](https://github.com/aleksey-stukalov/cuba-vision-clinic/archive/master.zip) or clone the project to your local PC.
+1. Run the CUBA Studio server and open it in a browser (default url is http://localhost:8111/studio/).
+1. Import the project by selecting its folder ![import project](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/import-project.png)
+1. Specify connection parameters to the database in project properties (note that if you use SQLEXPRESS or named instance you should specify your instance name in Connection Params, e.g. `;instance=SQLEXPRESS`) ![project properties](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/project-properties.png)
+ 
