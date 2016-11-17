@@ -29,4 +29,4 @@ To run this application follow the steps below:
 1. Run the CUBA Studio server and open it in a browser (default URL is http://localhost:8111/studio/).
 1. Import the project by selecting its folder. ![import project](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/import-project.png)
 1. Specify connection parameters to the database in project properties (note that if you use SQLEXPRESS or named instance you should specify your instance name in Connection Params, e.g. `;instance=SQLEXPRESS`). ![project properties](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/project-properties.png)
-1. Go **Run -> Start Application Server** in the menu.
+1. Press test connection and if it successfully works go **Run -> Start Application Server** in the menu.
