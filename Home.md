@@ -12,7 +12,7 @@ The Vision Clinic example stores data in two different databases, linking data b
 
 ![db-schema](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/db-schema.png)
 
-In fact, we need only the database, so you can find instructions of how to create it in the [Database](#Database) section.
+In fact, we need only the database, so you can find instructions of how to create it in the [Database](#database) section.
 
 ## Database
 To make your application up and running on MS SQL Server:
