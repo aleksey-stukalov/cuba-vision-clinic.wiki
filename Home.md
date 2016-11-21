@@ -34,5 +34,6 @@ Follow the steps below to run the application:
 1. Run the CUBA Studio server and open it in a browser (default URL is http://localhost:8111/studio/).
 1. Import the project by selecting its folder. ![import project](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/import-project.png)
 1. By default, the application uses in-memory relational database management system HSQL, so you already can start the application and the Studio will create a new empty database. You can navigate through the application, create products, invoices and so on. Proceed to the next step to see how it works with the original database of our legacy application. 
+1. Follow the instructions in the [Database](#database)
 1. Specify connection parameters to the database in project properties (note that if you use SQLEXPRESS or named instance you should specify your instance name in Connection Params, e.g. `;instance=SQLEXPRESS`). ![project properties](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/screenshots/project-properties.png)
 1. Press test connection and if shows success, invoke **Run -> Start Application Server** from the menu.
