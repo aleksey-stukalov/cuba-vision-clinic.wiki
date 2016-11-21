@@ -22,7 +22,7 @@ In fact, for our purposes we don’t need the whole Lightswitch application, it 
 To make your application up and running on MS SQL Server:
 
 1. Download and install MS SQL Server 2012+ from the [official website](https://www.microsoft.com/en-US/download/details.aspx?id=43351).
-1. Run [create-db.sql](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/mssql-db-scripts/create-db.sql) script; then run [insert-data.sql](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/mssql-db-scripts/insert-data.sql) script.
+1. Run [create-db.sql](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/mssql-db-scripts/create-db.sql) script; then run [insert-data.sql](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/mssql-db-scripts/insert-data.sql) script; finally apply the [create-cuba-related-tables.sql](https://github.com/aleksey-stukalov/cuba-vision-clinic/blob/master/mssql-db-scripts/create-cuba-related-tables.sql) script to create all CUBA-related tables and data.
 1. Enable SQL Server and Windows Authentication mode and `sa` user to login as it is shown [here](https://msdn.microsoft.com/en-us/library/ms188670.aspx). Remember password for the `sa`, it will be used for connecting the database from our CUBA application.
 
 ## Run CUBA application
