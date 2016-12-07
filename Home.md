@@ -8,7 +8,7 @@ We used an official MS LightSwitch sample application in order to show how your 
 
 **The migration tool doesn't change the structure of existing tables**, so CUBA and LS applications will have the ability to work simultaneously, using the same instance of the database.
 
-##LightSwith Application
+##LightSwitch Application
 
 You can find the [development guide](https://msdn.microsoft.com/en-us/library/ee256749.aspx) for the Vision Clinic sample and create it yourself or simply [download](https://code.msdn.microsoft.com/windowsdesktop/Visual-Studio-LightSwitch-c8e92df4) it. 
 
